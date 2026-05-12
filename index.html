@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geek Survey Form</title>
+    <style>
+        body{
+            background-color: rgb(24, 230, 27);
+        }
+        h1{
+            font-family: sans-serif;
+            font-size: 45px;
+            text-align: center;
+            margin-top: 0;
+        }
+        .container{
+            margin: 30px auto;
+            max-width: 600px;
+            padding: 25px;
+            background-color: white;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+        .form-wrap input{
+            padding-left: 10px;
+            padding-right: 400px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+        .form-wrap ::placeholder{
+            font-size: 14px;            
+        }
+        .form-wrap select{
+            padding-bottom: 10px;
+            padding-top: 10px;
+            padding-right: 500px;
+            padding-left: 10px;
+        }
+        textarea{
+            padding-left: 30px;
+            padding-right: 400px;
+            padding-bottom: 30px;
+        }
+        button{
+            background-color: rgb(20, 230, 27);
+            color: black;
+            padding-left: 270px;
+            padding-right: 270px;
+            font-size: 17px;
+        }
+        </style>
+</head>
+<body>
+    <h1>GeeksforGeeks Survey Form</h1>
+        <div class="container">
+            <div class="form-wrap">
+                <form>
+                    <div class="form-wrap">
+                        <label for="Name">Name</label><br>
+                        <input type="text" name="Name" id="Name" placeholder="Enter your name">
+                    </div>
+                    <br>
+                    <div class="form-wrap">
+                        <label for="Email">Email</label><br>
+                        <input type="email" name="email" id="email" placeholder="Enter your Email">
+                    </div>
+                    <br>
+                    <div class="form-wrap">
+                        <label for="Age">Age</label><br>
+                        <input type="text" name="age" id="age" placeholder="Enter your age">
+                    </div>
+                    <br>
+                    <div class="form-wrap">
+                        <label for="option">Which option best describes you?</label><br>
+                        <select name="option" id="option">
+                            <option value="Student" selected>Student</option>
+                            <option value="Worker">Worker</option>
+                            <option value="Trader">Trader</option>
+                        </select>
+                    </div>
+                    <br>
+                    <div class=form-wrap>
+                        <label for="recommendation">Would you recommend GeeksforGeek to a friend?</label><br>
+                        <input type="radio" name="radio" id="radio"/>yes <br>
+                        <input type="radio" name="radio" id="radio"/>No <br>
+                        <input type="radio" name="radio" id="radio"/>Maybe 
+                    </div>
+                    <br>
+                    <div class="form-wrap">
+                        <label for="check all that apply">Languages and Frameworks known (Check all that apply)</label><br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>C <br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>C++ <br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>C# <br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>Java <br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>Phython <br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>JavaScript <br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>React <br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>Angular <br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>Django <br>
+                        <input type="checkbox" name="check all that apply" id="check all that apply"/>Spring
+                    </div>
+                    <br>
+                    <div class="form-wrap">
+                        <label for="Comments">Any comments or suggestions</label><br>
+                        <textarea name="comments" id="comments"></textarea>
+                    </div>
+                    <br>
+                    <br>
+                    <button type="submit" class="btn">Submit</button>
+                    <br><br><br>             
+                </form>
+            </div>
+        </div>
+       
+</body>
+</html>
